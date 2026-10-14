@@ -1,41 +1,28 @@
 <h2>👋 Hi, I'm Vadim</h2>
 
 <p>
-  🚀 <strong>Frontend Developer</strong> specializing in <strong>Angular 2+</strong>, <strong>TypeScript</strong>, and <strong>Node.js</strong>
+  🚀 <strong>Python Backend Engineer</strong> · AI Integration
 </p>
 
 <p>
-  🤖 Currently diving into <strong>Machine Learning</strong> — combining frontend expertise with AI
-</p>
-
-<p>
-  📂 Check out my <strong>demo examples</strong> below
+  I build backends with <strong>FastAPI</strong>, <strong>Celery</strong>, and <strong>LLM/RAG</strong> pipelines — integrating ready-made ML models into real business processes. Previously a fullstack developer (C#, Angular), now fully focused on Python.
 </p>
 
 <hr>
 
 <h3>🛠 Tech Stack</h3>
 
-<div style="display: flex; gap: 10px; flex-wrap: wrap;">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
+<p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Pytorch">
-</div>
-
-<hr>
-
-<h3>📌 What I'm up to</h3>
-
-<ul>
-  <li>✅ Building modern web apps with Angular + Node.js</li>
-  <li>📚 Learning Machine Learning and AI fundamentals</li>
-  <li>🎯 Creating interactive demos to showcase my work</li>
-</ul>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white" alt="Pydantic">
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white" alt="Celery">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV">
+</p>
 
 <hr>
 
 <p>
-  📫 <strong>Explore my demos below</strong> — each repository is a working example of my frontend and ML experiments.
+  📂 See my <a href="https://github.com/zhdan88vadim?tab=repositories">demo projects</a>
 </p>
