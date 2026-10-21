@@ -4,9 +4,32 @@
   🚀 <strong>Python Backend Engineer</strong> · AI Integration
 </p>
 
-<p>
-  I build backends with <strong>FastAPI</strong>, <strong>Celery</strong>, and <strong>LLM/RAG</strong> pipelines — integrating ready-made ML models into real business processes. Previously a fullstack developer (C#, Angular), now fully focused on Python.
-</p>
+
+## About
+
+Fullstack developer with experience building web applications: C# on the backend, Angular on the frontend. Transitioned to Python to get closer to machine learning and the integration of models into business processes.
+
+I've studied the architecture of many open-source projects on GitHub, and I have my own as well. Worked with the  stack: Python, FastAPI, Pydantic, Celery, Ollama, LlamaIndex, Docker Compose, OpenCV, Pytorch.
+
+Looking for Python projects where I can apply my skills.
+
+
+## 🛠 Core Skills
+
+- **Backend & APIs:** Python, FastAPI, Pydantic, Celery, Redis, Node.js, C#
+- **AI & ML:** PyTorch, OpenCV, scikit-learn, YOLO, Ollama, LlamaIndex, RAG, LLM, Qdrant, Vector DB, Pandas
+- **Frontend:** TypeScript, Angular 12+, AngularJS, ReactJS, JavaScript, HTML5, CSS3, SCSS, Bootstrap
+- **Databases:** PostgreSQL, MS SQL 2012, Oracle 11.2
+- **DevOps & Tools:** Docker, Docker Compose, Visual Studio 2025, Android Studio, webpack, npm, Arduino IDE, PlatformIO
+- **Languages:** Python, TypeScript, JavaScript, C#, C++     
+
+---
+
+## 🧰 Other Skills
+
+- **Version Control:** Git, SVN, TFS
+- **Platforms:** Windows, Android, Linux, Microcontroller programming
+
 
 <hr>
 
